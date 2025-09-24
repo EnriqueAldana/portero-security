@@ -1,0 +1,48 @@
+
+Tareas de desarrollo
+
+1.- Implementar persistencia basada en MongoDB para
+	1.1 Usuarios  . Password debe ir encriptado. No permitir repetidos por tel movil
+	1.2 Rol. OK
+	1.3 Permisos. OK
+	1.4 Goiter (Coto). OK
+	1.5 Implementar restriccion de no duplicados para campos llave, por ej. el campo mobile_phone en usuario.
+	1.6 Implementar no duplicados para las colecciones de relacion.
+	1.7 Al borrar una entrada se debe eliminar su relacion, ej. Al borrar usuario, se debe borrar la relacion Usuario-Coto.
+	
+2.- Implementar fechas de creacion en zona horaria Americas/Mexico_City
+	
+Bibliografia
+
+Diseño arquitectura
+https://youtu.be/IiIK8CWZ7HA?si=xhKQASHn7Nb0eiXc
+Diagrama de clases y entidad relacion
+https://youtu.be/fFdtN5kLEj0?si=Tf6Vey5_BdkumQfc
+12. Implementación Modelos Spring Boot - Microservicio Seguridad
+https://youtu.be/tokhCoCst5s?si=cU78lTUmDKTZd7CP
+13. Implementación Repositorios Spring Boot - Microservicio Seguridad
+https://youtu.be/CYyiEDJ8hRM?si=uEHiKZLSQZVU4hAE
+14. Implementación Controladores Spring Boot - Microservicio Seguridad
+https://youtu.be/gsd3DZTb2eE?si=kVMPyZRNPBOiU91i
+15. Introducción a Pruebas
+https://youtu.be/7r35O3-YKmA?si=y2YQDOT2tk0xqTrT
+16. Pruebas de Integración - Postman y Spring boot
+https://youtu.be/cROD87Fziuc?si=1GUtGpQuSHtra1Ap
+17. Implementación relación uno a muchos (1-n) - Mongo - Spring Boot
+https://youtu.be/RmEGseu0_zc?si=AhYKBaV5CWn9CYEu
+18. Repaso Relación muchos a muchos en POO y MER
+https://youtu.be/uhZ_iCge3as?si=0pQo5gpNFGVR0aCr
+19. Implementación relación muchos a muchos (n-n) - Mongo - Spring Boot
+https://youtu.be/naMF-z2I1QY?si=mNdnfpTi1n238Pj9
+20. Cifrado Contraseñas con SHA256 Spring Boot - Mongo
+https://youtu.be/YyACPUQnEL4?si=ur8_AJDlv_To27Ts
+
+
+HTTP Codigos
+https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+
+Utilerias.
+
+Revisar servidores en un puerto.
+
+sudo lsof -i :8080

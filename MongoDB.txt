@@ -1,0 +1,37 @@
+Crear Schema de colecciones
+
+# Indice Compuesto Unico para la relacion Usuario-Coto-Rol 
+db.userGoiterRole.createIndex( {
+   "user": 1,
+   "goiter": 1,
+   "role": 1
+}, { unique: true } )
+
+Indice para Usuario
+db.user.createIndex( {
+   "mobile_phone": 1
+}, { unique: true } )
+db.user.createIndex( {
+   "email": 1
+}, { unique: true } )
+
+Indice  para Goiter
+db.goiter.createIndex( {
+   "uniqueId": 1
+}, { unique: true } )
+
+Indice  para Role
+db.role.createIndex( {
+   "name": 1
+}, { unique: true } )
+
+Indice  para Permission
+db.permission.createIndex( {
+   "url": 1
+}, { unique: true } )
+
+Indice Role-Permission
+db.rolePermission.createIndex( {
+   "role": 1,
+   "permission": 1
+}, { unique: true } )
